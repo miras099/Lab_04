@@ -1,10 +1,5 @@
 # Lab 04 — Event Handling & Reusable Components
 
-Студент: ____________________
-ID: ____________________
-Дата: ____________________
-
----
 
 ## Lab 4.1 — RegistrationForm
 
